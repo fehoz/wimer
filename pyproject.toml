@@ -1,0 +1,4 @@
+[project]
+name = "wimer"
+version = "0.1.0"
+description = "wimer: compact csv utility for delim sniff (python)"
